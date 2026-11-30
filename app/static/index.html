@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MediaVault — Creator workspace</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<aside class="sidebar"><div class="brand"><span class="mark">M</span><div><b>MediaVault</b><small>CREATOR WORKSPACE</small></div></div>
+<div class="label">LIBRARY</div><nav><button class="nav active" data-kind="all">▦ <span>All media</span></button><button class="nav" data-kind="video">▷ <span>Video</span></button><button class="nav" data-kind="image">▧ <span>Images</span></button><button class="nav" data-kind="raw">◈ <span>RAW files</span></button><button class="nav" data-kind="favorites">♡ <span>Favorites</span></button></nav>
+<div class="label collections-label">COLLECTIONS <button id="new-collection">+</button></div><div id="collections"></div><div class="local">● LOCAL LIBRARY<small>Your files stay on this device</small></div></aside>
+<main><header><div><div class="eyebrow">MEDIA LIBRARY / OVERVIEW</div><h1>Your footage. <span>In focus.</span></h1><p>A calm, searchable home for everything you shoot.</p></div><label class="import">＋ Import media<input id="file-input" type="file" multiple accept="video/*,image/*,.mxf,.dng,.nef,.arw,.cr2,.cr3"></label></header>
+<section class="stats"><div><small>TOTAL ASSETS</small><b id="total">0</b></div><div><small>VIDEO CLIPS</small><b id="videos">0</b></div><div><small>IMAGES</small><b id="images">0</b></div><div><small>LIBRARY SIZE</small><b id="size">0 B</b></div></section>
+<div class="toolbar"><input id="search" placeholder="⌕  Search footage, tags, notes, camera..."></div>
+<div class="section-head"><div><h2 id="heading">All media</h2><p id="count">0 assets</p></div><small>GRID VIEW</small></div><div id="grid" class="grid"></div></main>
+<dialog id="detail"><button class="close" id="close">×</button><div id="detail-content"></div></dialog><div id="toast"></div><script src="/static/app.js"></script></body></html>
