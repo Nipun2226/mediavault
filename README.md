@@ -36,6 +36,7 @@ By default, files and the SQLite database live in `data/`. Set `MEDIAVAULT_DATA_
 - `DELETE /api/assets/{id}`
 - `GET /api/assets/{id}/file`
 - `GET /api/collections`
+- `GET /api/collections/{collection_id}/assets`
 - `POST /api/collections`
 - `POST /api/collections/{collection_id}/assets/{asset_id}`
 - `DELETE /api/collections/{collection_id}/assets/{asset_id}`
